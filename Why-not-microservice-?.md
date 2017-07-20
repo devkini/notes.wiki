@@ -34,8 +34,12 @@ Dan Haywood in his [In Defense of Monolith][defense] article expand this topic f
 
 > In a sense, both a modular monolith and a microservices architecture are similar in that they are both modular at design time. Where they differ is that the former is monolithic at deployment time while microservices take this modularity all the way through to deployment also.
 
-> And this difference has big implications. To help decide which architecture to go for, it’s worth asking the question: “what is it you are trying to optimise for?” Two of the most important considerations are shown in figure 2. If your domain is (relatively) simple but you need to achieve “internet-scale” volumes, then a microservices architecture may well suit. But you must be confident enough in the domain to decide up-front the responsibilities and interfaces of each microservice. If your domain is complex and the expected volumes are
+> And this difference has big implications. To help decide which architecture to go for, it’s worth asking the question: “what is it you are trying to optimise for?” Two of the most important considerations are shown in figure 2. If your domain is (relatively) simple but you need to achieve “internet-scale” volumes, then a microservices architecture may well suit.
+
+> But you must be confident enough in the domain to decide up-front the responsibilities and interfaces of each microservice. If your domain is complex and the expected volumes are
 bounded (e.g. for use just within an enterprise) then a modular monolith makes more sense. A monolith will let you more easily refactor the responsibilities of the modules as your understanding of the domain deepens over time.
+
+> And for the tricky high complexity/high volume quadrant, I would argue that it’s wrong to optimize for scalability first. Instead, build a modular monolith to tackle the domain complexity, then refactor to a microservices architecture as and when higher volumes are achieved. This approach also lets you defer the higher implementation costs of a microservices architecture until such time that your volumes (and presumably revenue) justify the business case to spend the extra money. It also lets you adopt a hybrid approach if you wanted: mostly a monolith, with microservices extracted only as and when it makes sense.
 
 [microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
