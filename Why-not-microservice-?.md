@@ -2,7 +2,7 @@ We had a pretty heated discussion on #devkini group recently on the pros and con
 
 So I'll try to summarize all the pros and cons here so that I don't have to type it again whenever this topic come back into discussion.
 
-Firstly, what exactly is microservice ? I'll take Martin Fowler's words for this:-
+Firstly, what exactly is microservice ? I'll take [Martin Fowler's words][microservice] for this:-
 
 > In short, the microservice architectural style is an approach to developing a single application as a suite of small services, each running in its own process and communicating with lightweight mechanisms, often an HTTP resource API. These services are built around business capabilities and independently deployable by fully automated deployment machinery. There is a bare minimum of centralized management of these services, which may be written in different programming languages and use different data storage technologies.
 
@@ -26,5 +26,6 @@ For these argument, Sean Kelly in his [Microservice, please don't article][dont]
 
 > The biggest is simply that to do anything, you have to run an ever-increasing number of services to make even the smallest of changes. This means you have to invest time and effort into building and maintaining a simple way for engineers to run everything locally. Things like Docker can make this easier, but someone still needs to maintain these as things change.
 
+[microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
 https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
