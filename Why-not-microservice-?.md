@@ -30,6 +30,14 @@ People also confuse modularity or decoupling with distribution. If you just want
 
 > Don’t confuse decoupling with distribution. You can achieve decoupling by having a monolith, composed of well-defined modules, with well-defined interfaces, and you should. You don’t need to distribute your application as separate services in order to benefit from the decoupling you get by having modules with clear interfaces.
 
+Dan Haywood in his [In Defense of Monolith][defense] article expand this topic further:-
+
+> In a sense, both a modular monolith and a microservices architecture are similar in that they are both modular at design time. Where they differ is that the former is monolithic at deployment time while microservices take this modularity all the way through to deployment also.
+
+> And this difference has big implications. To help decide which architecture to go for, it’s worth asking the question: “what is it you are trying to optimise for?” Two of the most important considerations are shown in figure 2. If your domain is (relatively) simple but you need to achieve “internet-scale” volumes, then a microservices architecture may well suit. But you must be confident enough in the domain to decide up-front the responsibilities and interfaces of each microservice. If your domain is complex and the expected volumes are
+bounded (e.g. for use just within an enterprise) then a modular monolith makes more sense. A monolith will let you more easily refactor the responsibilities of the modules as your understanding of the domain deepens over time.
+
 [microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
 [enough]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
+[defense]:https://www.infoq.com/minibooks/emag-microservices-monoliths
