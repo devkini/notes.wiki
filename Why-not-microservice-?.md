@@ -32,4 +32,4 @@ People also confuse modularity or decoupling with distribution. If you just want
 
 [microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
-[enoug]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
+[enough]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
