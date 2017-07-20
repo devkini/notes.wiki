@@ -26,6 +26,10 @@ For these argument, Sean Kelly in his [Microservice, please don't article][dont]
 
 > The biggest is simply that to do anything, you have to run an ever-increasing number of services to make even the smallest of changes. This means you have to invest time and effort into building and maintaining a simple way for engineers to run everything locally. Things like Docker can make this easier, but someone still needs to maintain these as things change.
 
+People also confuse modularity or decoupling with distribution. If you just want to achieve modularity or reduce couping in your application, you don't have to introduce network boundary to achieve that. Adam Drake in his [Enough with microservices][enough] wrote:-
+
+> Don’t confuse decoupling with distribution. You can achieve decoupling by having a monolith, composed of well-defined modules, with well-defined interfaces, and you should. You don’t need to distribute your application as separate services in order to benefit from the decoupling you get by having modules with clear interfaces.
+
 [microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
-https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
+[enoug]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
