@@ -1,5 +1,5 @@
 ## Database init options
-Most example you'll see look like this:-
+Most [example](https://blog.ionelmc.ro/2014/12/28/terrible-choices-mysql/) you'll see look like this:-
 
 ```python
 DATABASES = {
