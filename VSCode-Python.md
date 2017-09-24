@@ -12,3 +12,9 @@ Using relative path in the settings:-
     "python.pythonPath": "${workspaceRoot}/.venv/bin/python3"
 }
 ```
+## Use pipenv to manage python environment
+
+```
+export PIPENV_VENV_IN_PROJECT=1
+pipenv --three # create python 3 virtualenv in .venv of current dir
+```
