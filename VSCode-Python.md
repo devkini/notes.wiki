@@ -3,9 +3,10 @@ Open workspace by opening the project folder, not file in that folder. This way,
 ```
 .vscode/settings.json
 ```
-```
 
 Using relative path in the settings:-
+
+```
 {
     "workbench.colorTheme": "Visual Studio Dark",
     "python.pythonPath": "${workspaceRoot}/.venv/bin/python3"
