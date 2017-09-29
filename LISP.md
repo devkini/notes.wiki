@@ -6,8 +6,6 @@
 > Some useful(i think) Common Lisp references:
 
 ## Common Lisp Runtimes(Choose your poison, I recommend start with SBCL)
-***
-
 1. SBCL: http://www.sbcl.org/
 2. Wasp Lisp(Not related to common lisp, but I though would be fun): https://sites.google.com/site/waspvm/
 3. Embeddable Common Lisp(ECL): https://common-lisp.net/project/ecl/tag/release.html
@@ -18,8 +16,6 @@
 8. CL21: https://github.com/cl21/cl21
 
 ## Common Tools
-***
-
 1. lispbox: https://common-lisp.net/project/lispbox/
 2. Emacs(Or spacemaacs) + SLIME + SBLC(or other variant)
 3. SLIME: https://common-lisp.net/project/slime/
@@ -42,8 +38,6 @@
 6. Full stack lisp: http://fullstacklisp.com/
 
 ## Known Companies Using Lisps
-***
-
 1. iRobot(Using Embedded Lisp)
 2. Grammarly (Variant of common lisp)
 3. Google Flight(ITA software, before it was bought, now no idea)
@@ -52,8 +46,6 @@
 6. List of companies using Clojure: https://clojure.org/community/companies
 
 ## Macros Use Cases
-***
-
 1. New control structures (case, dolist, dotimes, ...)
    1.1. Example clojure "go" macro
 2. Defining forms (defclass, defmethod, defun, ...)
@@ -62,8 +54,6 @@
 5. Sublanguages (LOOP, ...)
 
 ## Some Article on Using Common Lisp(Real Life)
-***
-
 1. Running Lisp In Production: https://tech.grammarly.com/blog/posts/Running-Lisp-in-Production.html
 2. How to Read Lisp Code: https://yoo2080.wordpress.com/2014/07/04/it-is-not-hard-to-read-lisp-code/
 3. Lisp Koans: https://github.com/google/lisp-koans
