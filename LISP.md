@@ -1,8 +1,13 @@
-One of our member shared this in our #devkini telegram group.
+**_One of our member shared this in our #devkini telegram group._**
 
-// Some useful(i think) Common Lisp references:
+***
 
-Common Lisp Runtimes(Choose your poison, I recommend start with SBCL)
+
+> Some useful(i think) Common Lisp references:
+
+## Common Lisp Runtimes(Choose your poison, I recommend start with SBCL)
+***
+
 1. SBCL: http://www.sbcl.org/
 2. Wasp Lisp(Not related to common lisp, but I though would be fun): https://sites.google.com/site/waspvm/
 3. Embeddable Common Lisp(ECL): https://common-lisp.net/project/ecl/tag/release.html
@@ -12,7 +17,9 @@ Common Lisp Runtimes(Choose your poison, I recommend start with SBCL)
 7. Clasp — Bringing Common Lisp and C++ Together: https://github.com/drmeister/clasp
 8. CL21: https://github.com/cl21/cl21
 
-Common Tools
+## Common Tools
+***
+
 1. lispbox: https://common-lisp.net/project/lispbox/
 2. Emacs(Or spacemaacs) + SLIME + SBLC(or other variant)
 3. SLIME: https://common-lisp.net/project/slime/
@@ -26,7 +33,7 @@ Common Tools
 9. Stackoverflow Docs: https://stackoverflow.com/documentation/common-lisp/
 10. Common Lisp Net: https://common-lisp.net/
 
-Books
+## Books
 1. Practical common lisp: http://www.gigamonkeys.com/book/
 2. Lisp For the Web: https://leanpub.com/lispweb
 3. Lisp In Small Pieces: https://pages.lip6.fr/Christian.Queinnec/WWW/LiSP.html
@@ -34,7 +41,9 @@ Books
 5. The Common Lisp Cookbook: https://github.com/LispCookbook/cl-cookbook
 6. Full stack lisp: http://fullstacklisp.com/
 
-Known Companies Using Lisps
+## Known Companies Using Lisps
+***
+
 1. iRobot(Using Embedded Lisp)
 2. Grammarly (Variant of common lisp)
 3. Google Flight(ITA software, before it was bought, now no idea)
@@ -42,8 +51,9 @@ Known Companies Using Lisps
 5. Tech Co-op (Non profit, common lisp)
 6. List of companies using Clojure: https://clojure.org/community/companies
 
+## Macros Use Cases
+***
 
-Macros Use Cases
 1. New control structures (case, dolist, dotimes, ...)
    1.1. Example clojure "go" macro
 2. Defining forms (defclass, defmethod, defun, ...)
@@ -51,7 +61,9 @@ Macros Use Cases
 4. Custom Evaluation control (AND, OR, ...)
 5. Sublanguages (LOOP, ...)
 
-Some Article on Using Common Lisp(Real Life)
+## Some Article on Using Common Lisp(Real Life)
+***
+
 1. Running Lisp In Production: https://tech.grammarly.com/blog/posts/Running-Lisp-in-Production.html
 2. How to Read Lisp Code: https://yoo2080.wordpress.com/2014/07/04/it-is-not-hard-to-read-lisp-code/
 3. Lisp Koans: https://github.com/google/lisp-koans
@@ -75,10 +87,10 @@ Some Article on Using Common Lisp(Real Life)
     18.3 First macros: https://deque.blog/2017/05/09/lisp-meta-programming-for-c-developers-first-macros/
     18.4 Compile time computations: https://deque.blog/2017/05/16/lisp-meta-programming-for-c-developers-compile-time-computations/
 19. Little Lisp interpreter: https://maryrosecook.com/blog/post/little-lisp-interpreter
-20. Interop series: 
-    20.1: CALLING C AND C++ CODE FROM COMMON LISP USING CFFI: https://z0ltan.wordpress.com/2016/09/16/interop-mini-series-calling-c-and-c-code-from-common-lisp-using-cffi-part-1/
+20. Interop series:
+    20.1. CALLING C AND C++ CODE FROM COMMON LISP USING CFFI: https://z0ltan.wordpress.com/2016/09/16/interop-mini-series-calling-c-and-c-code-from-common-lisp-using-cffi-part-1/
     20.2  CALLBACKS SPECIAL! : https://z0ltan.wordpress.com/2016/09/23/interop-mini-series-callbacks-special-part-2a/
-    20.2: CALLING C AND C++ CALLBACKS FROM COMMON LISP: https://z0ltan.wordpress.com/2016/10/04/interop-mini-series-calling-c-and-c-callbacks-from-common-lisp-part-2c/
+    20.2. CALLING C AND C++ CALLBACKS FROM COMMON LISP: https://z0ltan.wordpress.com/2016/10/04/interop-mini-series-calling-c-and-c-callbacks-from-common-lisp-part-2c/
 21. Can Lisp Macro Change Lisp Syntax?: http://www.xahlee.info/comp/lisp_syntax_macro_reader.html
 22. Lisp's List Problem: http://ergoemacs.org/emacs/lisp_list_problem.html
 23. Concepts and Confusions of Prefix, Infix, Postfix and Lisp Notations: http://xahlee.info/UnixResource_dir/writ/notations.html
@@ -87,7 +99,7 @@ Some Article on Using Common Lisp(Real Life)
 26. What's Lisp-1, What's Lisp-2? Bad Jargon or Good Jargon? http://ergoemacs.org/emacs/lisp1_vs_lisp2.html
 27. ASDF 3, or Why Lisp is Now an Acceptable Scripting Language: http://fare.tunes.org/files/asdf3/asdf3-2014.html
 28. The Anatomy of a Puzzle: https://chriskohlhepp.wordpress.com/reasoning-systems/specification-driven-programming-in-common-lisp/
-29: An operating system written in Common Lisp: https://github.com/froggey/Mezzano
-30: paren UX in the early days of Lisp: https://github.com/shaunlebron/history-of-lisp-editing
+29. An operating system written in Common Lisp: https://github.com/froggey/Mezzano
+30. paren UX in the early days of Lisp: https://github.com/shaunlebron/history-of-lisp-editing
 31. Drawing using monte carlo: http://inconvergent.net/grains-of-sand/
-32: Wasp Lisp - a Small Scheme-like Lisp: https://bluishcoder.co.nz/2009/11/27/wasp-lisp-small-scheme-like-lisp.html
+32. Wasp Lisp - a Small Scheme-like Lisp: https://bluishcoder.co.nz/2009/11/27/wasp-lisp-small-scheme-like-lisp.html
