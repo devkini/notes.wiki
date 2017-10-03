@@ -1,6 +1,6 @@
 We're docker, ok just kidding. But lately, we talked a lot about docker in the group.
 
-Override entrypoint:-
+## Override entrypoint
 
 ```
 docker run -it --entrypoint=/bin/bash userorg/imagename:tagname
