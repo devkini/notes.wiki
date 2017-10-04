@@ -19,3 +19,14 @@ When you `docker run -it drone /bin/bash`, you'll output like "No help for /bin/
 ```
 
 For more info on `CMD` vs `ENTRYPOINT`, you can read https://www.ctl.io/developers/blog/post/dockerfile-entrypoint-vs-cmd/.
+
+## Extract full fs of a given docker image into tmp/fs
+```
+mkdir tmp
+cd tmp
+docker save alpine | tar xf -
+cd ..
+mkdir fs
+cd fs
+find ../tmp *.tar -exec tar xf {} \;
+```
