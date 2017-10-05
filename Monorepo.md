@@ -33,3 +33,5 @@ Another member said this:-
 
 >I was thinking about offloading a lot the dependency management to composer/bower(for js,css asset)
 ```
+
+http://blog.shippable.com/our-journey-to-microservices-and-a-mono-repository ([archived](http://archive.is/r0gyi))
