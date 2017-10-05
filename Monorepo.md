@@ -15,18 +15,17 @@ From one of our member:-
 
 Another member said this:-
 
-```
-We have a monorepo for wordpress development. More than dozen of plugins sitting in a repo. A few thing i find convenient with this approach.
+>We have a monorepo for wordpress development. More than dozen of plugins sitting in a repo. A few thing i find convenient with this approach.
 
-1. reusing code is easy.
-2. a common convention is shared between all plugin.
-3. a config file that toggles which plugin/file to run at runtime. Easier to troubleshoot stuff.
-4. a weird problem once fixed, its fixed for all plugins, and the solution is shared between all plugins(no more extra thinking).
+>1. reusing code is easy.
+>2. a common convention is shared between all plugin.
+>3. a config file that toggles which plugin/file to run at runtime. Easier to troubleshoot stuff.
+>4. a weird problem once fixed, its fixed for all plugins, and the solution is shared between all plugins(no more extra thinking).
 
-Problems:
-1. Commits from multiple different project into one repo . To make commit message more sensible, i veto mandatory issue key in commits.
-2. Folks can't understand why certain convention/code exist.
-3. PHP namespace is global. Namespace clashes when plugins from the same monorepo is being loaded into wordpress.
+>Problems:
+>1. Commits from multiple different project into one repo . To make commit message more sensible, i veto mandatory issue key in commits.
+>2. Folks can't understand why certain convention/code exist.
+>3. PHP namespace is global. Namespace clashes when plugins from the same monorepo is being loaded into wordpress.
 
-I was thinking about offloading a lot the dependency management to composer/bower(for js,css asset)
+>I was thinking about offloading a lot the dependency management to composer/bower(for js,css asset)
 ```
