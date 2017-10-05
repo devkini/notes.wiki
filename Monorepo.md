@@ -1,0 +1,5 @@
+The common wisdom in dev community is to break our code into separate repo if the functionalities can be standalone. This is to avoid a giant source code repository where everything under the sun being lumped in together. Instead, separate small repos being pulled in together using some sort of dependencies management like pip, npm, composer, gem or built-in vsc tools like svn externals or git submodule.
+
+But there are some prominent organizations that prefer the traditional approach of single and large code repositories, loosely known as monorepo.
+
+>Monorepos aren’t strictly superior to manyrepos. They’re not strictly worse, either. My point isn’t that you should definitely switch to a monorepo; it’s merely that using a monorepo isn’t totally unreasonable, that folks at places like Google, Facebook, Twitter, Digital Ocean, and Etsy might have good reasons for preferring a monorepo over hundreds or thousands or tens of thousands of smaller repos. - http://danluu.com/monorepo/
