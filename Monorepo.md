@@ -12,6 +12,8 @@ Even Windows adopting monorepo - https://www.visualstudio.com/learn/gvfs-design-
 From one of our member:-
 
 > We use one big monorepo. Even though we have a bunch of separated services it still makes things like updating their APIs much easier as you can update the call points as well in the same commit.
+> Q: what about modules that can be used by different project, do you factor that out from the monorepo ?
+> Yes those get their own repo and are included as git submodule in the mono-repo.
 
 Another member said this:-
 
