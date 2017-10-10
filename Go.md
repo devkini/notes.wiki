@@ -11,8 +11,8 @@ mkdir $HOME/go/work # this is where we store our Go code.
 2. Define the essential path in your `~/.profile`:-
 
 ```
-GOROOT=$HOME/go/go
-GOPATH=$HOME/go/work
+export GOROOT=$HOME/go/go
+export GOPATH=$HOME/go/work
 PATH="$HOME/bin:$HOME/.local/bin:$PATH:$GOROOT/bin"
 ```
 Make sure to `source ~/.profile` to apply the changes.
@@ -32,3 +32,7 @@ tar xzf go1.9.1.linux-amd64.tar.gz
 You should now has `$HOME/go/go` directory.
 
 5. Done. Test your new Go with `go version`.
+
+Now let's test our new Go to build Caddy web server.
+
+go get github.com/mholt/caddy/caddy
