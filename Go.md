@@ -40,3 +40,4 @@ Now let's test our new Go to build Caddy web server.
 ```
 go get github.com/mholt/caddy/caddy
 ```
+You can find the newly built binary in `$GOPATH/bin/caddy`. For convenience, you can add `$GOPATH/bin` to your `$PATH` so you can just type `caddy`.
