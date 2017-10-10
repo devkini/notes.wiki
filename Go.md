@@ -1,6 +1,7 @@
 This is my Go quickstart.
 
 ## Ubuntu
+### Install & Setup
 1. Create the directory. My preference is `$HOME/go`:-
 
 ```
@@ -33,6 +34,9 @@ You should now has `$HOME/go/go` directory.
 
 5. Done. Test your new Go with `go version`.
 
+### Usage
 Now let's test our new Go to build Caddy web server.
 
+```
 go get github.com/mholt/caddy/caddy
+```
