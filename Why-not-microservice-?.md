@@ -41,6 +41,8 @@ bounded (e.g. for use just within an enterprise) then a modular monolith makes m
 
 > And for the tricky high complexity/high volume quadrant, I would argue that it’s wrong to optimize for scalability first. Instead, build a modular monolith to tackle the domain complexity, then refactor to a microservices architecture as and when higher volumes are achieved. This approach also lets you defer the higher implementation costs of a microservices architecture until such time that your volumes (and presumably revenue) justify the business case to spend the extra money. It also lets you adopt a hybrid approach if you wanted: mostly a monolith, with microservices extracted only as and when it makes sense.
 
+https://segment.com/blog/goodbye-microservices/
+
 [microservice]:https://martinfowler.com/articles/microservices.html
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
 [enough]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
