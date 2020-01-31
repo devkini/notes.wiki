@@ -46,6 +46,7 @@ bounded (e.g. for use just within an enterprise) then a modular monolith makes m
 https://segment.com/blog/goodbye-microservices/
 
 https://medium.com/@Alibaba_Cloud/conways-law-a-theoretical-basis-for-the-microservice-architecture-c666f7fcc66a
+
 [microservice]:https://martinfowler.com/articles/microservices.html
 
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
