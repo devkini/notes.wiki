@@ -50,6 +50,6 @@ https://medium.com/@Alibaba_Cloud/conways-law-a-theoretical-basis-for-the-micros
 [microservice]:https://martinfowler.com/articles/microservices.html
 
 [dont]:http://basho.com/posts/technical/microservices-please-dont/
-[enough]:https://aadrake.com/posts/2017-05-20-enough-with-the-microservices.html
+[enough]:http://web.archive.org/web/20230121031952/https://adamdrake.com/enough-with-the-microservices.html
 [defense]:https://www.infoq.com/minibooks/emag-microservices-monoliths
 [shopify]:https://engineering.shopify.com/blogs/engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity
